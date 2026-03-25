@@ -5,6 +5,7 @@ services:
       dockerfile: ./dockerfile.dev
     volumes:
       - './ciad-frontend:/app'
+      - /app/node_modules
     environment:
       - PORT=4321
       - HOST=0.0.0.0
